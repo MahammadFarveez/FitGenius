@@ -1,0 +1,6 @@
+{
+  "name": "FitGenius AI",
+  "description": "Your AI-Powered Personal Fitness Coach featuring an intelligent Gemini fitness chatbot, personalized workout plan generator, Indian nutrition assistant, progress tracker, and searchable exercise library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

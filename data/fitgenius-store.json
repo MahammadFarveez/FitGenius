@@ -1,0 +1,230 @@
+{
+  "profile": {
+    "name": "Arjun Mehta",
+    "age": 22,
+    "heightCm": 175,
+    "weightKg": 71.2,
+    "targetWeightKg": 75,
+    "fitnessGoal": "muscle_gain",
+    "experienceLevel": "beginner",
+    "workoutLocation": "home",
+    "availableEquipment": [
+      "Dumbbells",
+      "Resistance Bands",
+      "Pull-up Bar",
+      "Bodyweight"
+    ],
+    "createdAt": "2026-11-01T09:00:00.000Z",
+    "updatedAt": "2026-12-04T01:21:43.013Z"
+  },
+  "workoutPlans": [
+    {
+      "id": "plan_starter_upper_lower",
+      "title": "4-Day Balanced Strength & Muscle Starter",
+      "fitnessGoal": "muscle_gain",
+      "experienceLevel": "beginner",
+      "workoutLocation": "home",
+      "daysPerWeek": 4,
+      "durationMinutes": 45,
+      "days": [
+        {
+          "dayNumber": 1,
+          "dayTitle": "Day 1 · Upper Body Push & Pull",
+          "focus": "Chest, Back & Shoulders",
+          "warmup": "5 min arm circles, band pull-aparts, and scapular push-ups.",
+          "exercises": [
+            {
+              "id": "d1_e1_pushups",
+              "name": "Standard Push-ups",
+              "muscleGroup": "Chest",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 60,
+              "instructions": "Brace your core, lower your chest smoothly toward the floor with elbows at 45 degrees, and press back up.",
+              "difficulty": "beginner"
+            },
+            {
+              "id": "d1_e2_db_row",
+              "name": "Single-Arm Dumbbell Row",
+              "muscleGroup": "Back",
+              "sets": 3,
+              "reps": "10-12 per side",
+              "restSeconds": 60,
+              "instructions": "Hinge at the hips with a flat back and pull the dumbbell toward your hip pocket.",
+              "difficulty": "beginner"
+            },
+            {
+              "id": "d1_e3_db_shoulder_press",
+              "name": "Seated Dumbbell Shoulder Press",
+              "muscleGroup": "Shoulders",
+              "sets": 3,
+              "reps": "10",
+              "restSeconds": 75,
+              "instructions": "Press dumbbells overhead without overarching your lower back; control the descent for 2 seconds.",
+              "difficulty": "beginner"
+            },
+            {
+              "id": "d1_e4_plank",
+              "name": "Forearm Plank",
+              "muscleGroup": "Abs & Core",
+              "sets": 3,
+              "reps": "35-45 sec",
+              "restSeconds": 45,
+              "instructions": "Keep glutes squeezed and ribs tucked down so your spine stays neutral.",
+              "difficulty": "beginner"
+            }
+          ]
+        },
+        {
+          "dayNumber": 2,
+          "dayTitle": "Day 2 · Lower Body Foundation",
+          "focus": "Quads, Hamstrings & Glutes",
+          "warmup": "5 min bodyweight squats, hip hinges, and ankle mobility.",
+          "exercises": [
+            {
+              "id": "d2_e1_goblet_squat",
+              "name": "Dumbbell Goblet Squat",
+              "muscleGroup": "Legs",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "instructions": "Hold one dumbbell vertically at chest height, sit between your hips, and drive up through mid-foot.",
+              "difficulty": "beginner"
+            },
+            {
+              "id": "d2_e2_rdl",
+              "name": "Dumbbell Romanian Deadlift",
+              "muscleGroup": "Legs",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 75,
+              "instructions": "Keep knees softly bent and push hips straight back until you feel a hamstring stretch.",
+              "difficulty": "beginner"
+            },
+            {
+              "id": "d2_e3_reverse_lunge",
+              "name": "Alternating Reverse Lunges",
+              "muscleGroup": "Legs",
+              "sets": 3,
+              "reps": "8 per leg",
+              "restSeconds": 60,
+              "instructions": "Step back smoothly, keep your front shin upright, and press through the front heel.",
+              "difficulty": "beginner"
+            }
+          ]
+        }
+      ],
+      "completedExerciseIds": [],
+      "createdAt": "2026-11-18T10:00:00.000Z",
+      "updatedAt": "2026-12-04T01:18:00.962Z"
+    }
+  ],
+  "progressLogs": [
+    {
+      "id": "log_w1",
+      "date": "2026-11-05",
+      "weightKg": 69.8,
+      "heightCm": 175,
+      "waterLiters": 2.4,
+      "workoutsCompleted": 3,
+      "weeklyActivityMinutes": 135,
+      "notes": "Started consistent home dumbbell sessions.",
+      "createdAt": "2026-11-05T18:00:00.000Z"
+    },
+    {
+      "id": "log_w2",
+      "date": "2026-11-12",
+      "weightKg": 70.2,
+      "heightCm": 175,
+      "waterLiters": 2.7,
+      "workoutsCompleted": 4,
+      "weeklyActivityMinutes": 165,
+      "notes": "Added protein from eggs and paneer.",
+      "createdAt": "2026-11-12T18:00:00.000Z"
+    },
+    {
+      "id": "log_w3",
+      "date": "2026-11-19",
+      "weightKg": 70.7,
+      "heightCm": 175,
+      "waterLiters": 3,
+      "workoutsCompleted": 4,
+      "weeklyActivityMinutes": 180,
+      "notes": "Increased goblet squat reps cleanly.",
+      "createdAt": "2026-11-19T18:00:00.000Z"
+    },
+    {
+      "id": "log_w4",
+      "date": "2026-11-26",
+      "weightKg": 71.2,
+      "heightCm": 175,
+      "waterLiters": 3.1,
+      "workoutsCompleted": 4,
+      "weeklyActivityMinutes": 195,
+      "notes": "Feeling stronger on push-ups and rows.",
+      "createdAt": "2026-11-26T18:00:00.000Z"
+    },
+    {
+      "id": "log_1796347298740",
+      "date": "2026-12-04",
+      "weightKg": 71.2,
+      "heightCm": 175,
+      "waterLiters": 2.8,
+      "workoutsCompleted": 4,
+      "weeklyActivityMinutes": 180,
+      "createdAt": "2026-12-04T01:21:38.740Z"
+    },
+    {
+      "id": "log_1796347300802",
+      "date": "2026-12-04",
+      "weightKg": 71.2,
+      "heightCm": 175,
+      "waterLiters": 2.8,
+      "workoutsCompleted": 4,
+      "weeklyActivityMinutes": 180,
+      "createdAt": "2026-12-04T01:21:40.802Z"
+    },
+    {
+      "id": "log_1796347303013",
+      "date": "2026-12-04",
+      "weightKg": 71.2,
+      "heightCm": 175,
+      "waterLiters": 2.8,
+      "workoutsCompleted": 4,
+      "weeklyActivityMinutes": 180,
+      "createdAt": "2026-12-04T01:21:43.013Z"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": "msg_reset_1796347087490",
+      "role": "assistant",
+      "content": "Chat cleared. Ask me anything about training form, weekly splits, nutrition estimates, or exercise substitutes.",
+      "createdAt": "2026-12-04T01:18:07.490Z"
+    },
+    {
+      "id": "msg_u_1796347485009",
+      "role": "user",
+      "content": "give me some cheap preotein recs",
+      "createdAt": "2026-12-04T01:24:45.009Z"
+    },
+    {
+      "id": "msg_a_1796347485010",
+      "role": "assistant",
+      "content": "Hello Arjun! It’s great to have you on board. Achieving your goal of hitting 75 kg is a realistic and exciting journey. Since you are looking to build muscle, protein is your best friend—it provides the building blocks for muscle repair and growth.\n\nAs a beginner, you don't need expensive supplements to see results. You can get high-quality protein through affordable, everyday grocery items. \n\n***\n\n### Top Budget-Friendly Protein Sources\n\nHere are the most cost-effective, high-protein foods that you can easily incorporate into your home meals:\n\n*   **Eggs:** The gold standard for affordability and quality. They contain all essential amino acids. \n    *   *Tip:* Keep boiled eggs in the fridge for a quick snack.\n*   **Lentils and Chickpeas (Dal/Chana):** These are pantry staples. They are very inexpensive, packed with fiber, and contain a solid amount of protein, especially when paired with a grain like rice.\n*   **Cottage Cheese (Paneer) or Greek Yogurt:** Excellent sources of casein and whey protein. They are great for post-workout recovery.\n*   **Soy Chunks/Soya Nuggets:** These are a \"cheat code\" for budget bodybuilding. They have one of the highest protein-per-dollar ratios of any food source.\n*   **Peanut Butter:** While it contains fats, it’s a very calorie-dense and affordable way to hit your daily protein and calorie targets (crucial for your muscle gain goal).\n*   **Canned Tuna or Sardines:** If you eat fish, these are shelf-stable, convenient, and packed with high-quality protein and Omega-3s.\n*   **Oats:** While primarily a carb source, oats contain more protein than most other grains. Eating them with milk or yogurt boosts the protein content significantly.\n\n***\n\n### A Note on Nutrition\n*   **Estimates:** These food choices provide high protein, but exact macro counts depend on serving sizes and specific brands. Use a basic kitchen scale if you want to track your intake accurately.\n*   **Quality vs. Quantity:** Aim for a variety of these sources to ensure you get a full spectrum of nutrients.\n*   **Professional Guidance:** If you have specific dietary restrictions or concerns, I highly recommend consulting with a **Registered Dietitian**. They can create a personalized meal plan that fits your exact budget and preferences.\n\n***\n\n### Quick Coaching Reminder\nAs you start your muscle-gain journey, remember:\n1. **Consistency:** It’s better to hit your protein goal every day rather than having a massive amount one day and skipping the next.\n2. **Listen to your body:** If you feel sharp pain, dizziness, or chest discomfort during your workouts, **stop immediately and seek medical attention.** \n3. **Stay Hydrated:** Increasing your protein intake means you should also keep your water intake high to support digestion and kidney function.\n\n**How is your current training plan looking?** Would you like me to help you design a home-based dumbbell and bodyweight routine to complement these protein sources?",
+      "createdAt": "2026-12-04T01:24:45.009Z"
+    },
+    {
+      "id": "msg_u_1796347486279",
+      "role": "user",
+      "content": "How much protein do I need daily?",
+      "createdAt": "2026-12-04T01:24:46.279Z"
+    },
+    {
+      "id": "msg_a_1796347486280",
+      "role": "assistant",
+      "content": "Hi Arjun! It’s great to meet you. Helping you reach that 75 kg goal by building lean muscle is a fantastic objective. Since you're just starting out, keeping your nutrition consistent is just as important as your workouts.\n\n### Protein Intake for Muscle Gain\nFor someone at your age and activity level looking to build muscle, research generally supports a protein intake of roughly **1.6 to 2.0 grams of protein per kilogram of body weight**.\n\nGiven your current weight of **71.2 kg**, here is the breakdown:\n*   **Daily Target:** Approximately **114g to 142g of protein per day.**\n\n***\n\n### Important Notes on Nutrition\n*   **Estimates, Not Exacts:** Please remember that these figures are based on general exercise science guidelines and are approximate estimates. Everyone’s digestion, absorption, and metabolic rate vary slightly.\n*   **Consistency is Key:** Try to spread your protein intake across 3–4 meals throughout the day rather than eating it all at once. This helps keep your body in a \"muscle-building\" state (muscle protein synthesis) more effectively.\n*   **Professional Advice:** If you have specific dietary restrictions, health concerns, or want a highly personalized plan, I strongly recommend consulting with a **Registered Dietitian (RD)**. They can provide a tailored plan that fits your lifestyle perfectly.\n\n### Quick Tips for Hitting Your Goal\n1.  **Prioritize Whole Foods:** Lean meats (chicken, turkey), fish, eggs, Greek yogurt, and cottage cheese are excellent sources.\n2.  **Don't Ignore Plants:** Lentils, chickpeas, quinoa, tofu, and beans are fantastic additions that also provide fiber.\n3.  **Protein Supplements:** While whole foods are best, if you find it hard to hit your goal through meals, a simple whey or plant-based protein powder can be a convenient \"bridge.\"\n4.  **Track for a Week:** Try using an app to track your food for just one week. It’s an eye-opening way to see how much protein you are *actually* getting versus what you *think* you're getting.\n\n### A Gentle Reminder on Safety\nIf you decide to make significant changes to your diet or fitness routine, it is always a good idea to chat with your primary care physician to ensure your plan aligns with your personal health history.\n\n**Are you ready to talk about how we can structure your home workouts to match these nutrition goals?** I can help you build a beginner-friendly routine using your dumbbells and bands!",
+      "createdAt": "2026-12-04T01:24:46.279Z"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Personal fitness profile used to tailor AI coaching, workouts, and nutrition targets.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the profile owner.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "description": "User display name or nickname.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "age": {
+          "type": "number",
+          "description": "User age in years."
+        },
+        "heightCm": {
+          "type": "number",
+          "description": "Height in centimeters."
+        },
+        "weightKg": {
+          "type": "number",
+          "description": "Current weight in kilograms."
+        },
+        "targetWeightKg": {
+          "type": "number",
+          "description": "Target weight in kilograms."
+        },
+        "fitnessGoal": {
+          "type": "string",
+          "enum": ["muscle_gain", "weight_loss", "strength", "general_fitness"],
+          "maxLength": 32
+        },
+        "experienceLevel": {
+          "type": "string",
+          "enum": ["beginner", "intermediate", "advanced"],
+          "maxLength": 24
+        },
+        "workoutLocation": {
+          "type": "string",
+          "enum": ["home", "gym"],
+          "maxLength": 16
+        },
+        "availableEquipment": {
+          "type": "array",
+          "description": "List of available equipment items (max 15)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "name", "age", "heightCm", "weightKg", "targetWeightKg", "fitnessGoal", "experienceLevel", "workoutLocation", "availableEquipment", "createdAt", "updatedAt"]
+    },
+    "WorkoutPlan": {
+      "title": "WorkoutPlan",
+      "description": "Saved AI-generated weekly workout plan with exercise completion tracking.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "fitnessGoal": {
+          "type": "string",
+          "enum": ["muscle_gain", "weight_loss", "strength", "general_fitness"],
+          "maxLength": 32
+        },
+        "experienceLevel": {
+          "type": "string",
+          "enum": ["beginner", "intermediate", "advanced"],
+          "maxLength": 24
+        },
+        "workoutLocation": {
+          "type": "string",
+          "enum": ["home", "gym"],
+          "maxLength": 16
+        },
+        "daysPerWeek": {
+          "type": "number"
+        },
+        "durationMinutes": {
+          "type": "number"
+        },
+        "days": {
+          "type": "array",
+          "description": "Weekly workout days array (max 7)."
+        },
+        "completedExerciseIds": {
+          "type": "array",
+          "description": "List of completed exercise identifiers (max 100)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "uid", "title", "fitnessGoal", "experienceLevel", "workoutLocation", "daysPerWeek", "durationMinutes", "days", "completedExerciseIds", "createdAt", "updatedAt"]
+    },
+    "ProgressEntry": {
+      "title": "ProgressEntry",
+      "description": "Historical body weight, water intake, workout completion, and weekly activity log.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "date": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "weightKg": {
+          "type": "number"
+        },
+        "heightCm": {
+          "type": "number"
+        },
+        "waterLiters": {
+          "type": "number"
+        },
+        "workoutsCompleted": {
+          "type": "number"
+        },
+        "weeklyActivityMinutes": {
+          "type": "number"
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "uid", "date", "weightKg", "heightCm", "waterLiters", "workoutsCompleted", "weeklyActivityMinutes", "createdAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "Persisted conversational message between the user and FitGenius AI coach.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "role": {
+          "type": "string",
+          "enum": ["user", "assistant"],
+          "maxLength": 16
+        },
+        "content": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "uid", "role", "content", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/profile/{profileId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User's private fitness profile document."
+    },
+    "/users/{userId}/workoutPlans/{planId}": {
+      "schema": { "$ref": "#/entities/WorkoutPlan" },
+      "description": "User's saved personalized workout plans."
+    },
+    "/users/{userId}/progressLogs/{logId}": {
+      "schema": { "$ref": "#/entities/ProgressEntry" },
+      "description": "User's daily/weekly fitness progress logs."
+    },
+    "/users/{userId}/chatMessages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "User's AI fitness coaching conversation history."
+    }
+  }
+}
